@@ -1,5 +1,5 @@
 {
-  "latest_version": "1.0.1",
-  "download_url": "https://github.com/devicomputer/tally-updates/releases/download/v1.0.1/BankToTally.exe",
-  "release_notes": "Improved bank parser accuracy and balance audit."
+  "latest_version": "1.0.2",
+  "download_url": "https://github.com/devicomputer/tally-updates/releases/download/v1.0.1/BankToTally_Setup_v1.0.1.exe",
+  "release_notes": "Test auto-update alert and download link."
 }
