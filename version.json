@@ -1,7 +1,7 @@
 {
-  "latest_version": "1.0.7",
+  "latest_version": "1.0.8",
   "min_supported_version": "1.0.4",
   "force_update": false,
-  "download_url": "https://github.com/devicomputer/tally-updates/releases/download/v1.0.7/BankToTally_Setup_v1.0.7.exe",
+  "download_url": "https://github.com/devicomputer/tally-updates/releases/download/v1.0.8/BankToTally_Setup_v1.0.8.exe",
   "release_notes": "Added 30-day offline validity lock and mandatory update support."
 }
